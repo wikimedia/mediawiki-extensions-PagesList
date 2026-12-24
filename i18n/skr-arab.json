@@ -1,0 +1,21 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"pageslist-desc": "صفحیاں دی لسٹ وکھاندا ہے",
+	"pageslist": "صفحیاں دی لسٹ",
+	"pageslistquerypage": "صفحاں دی لسٹ پچھ صفحہ",
+	"pageslist-legend": "صفحیاں دی لسٹ دے اختیارات",
+	"pageslist-categories": "ونکی:",
+	"pageslist-title": "عنوان",
+	"pageslist-last-modified": "آخری تبدیلی",
+	"pageslist-last-user": "آخری تبدیلی بذریعہ",
+	"pageslist-basepage": "دے ذیلی صفحے (ناں اسپیس شامل):",
+	"apihelp-pageslist-summary": "وکی وچ موجود صفحیاں دی لسٹ ݙکھیندی ہے۔",
+	"apihelp-pageslist-param-draw": "یقینی بݨاوݨ آلی قدر جو جواب ایں درخواست نال ملدے",
+	"apihelp-pageslist-param-start": "نتیجہ آفسیٹ، صفر توں شروع",
+	"apihelp-pageslist-param-length": "واپس کرݨ آلے نتیجیاں دی ڳݨتری",
+	"apihelp-pageslist-example": "PagesList توں نتیجے 10-19 گھنو"
+}
