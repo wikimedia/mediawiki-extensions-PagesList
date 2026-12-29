@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Robby"
+			"Robby",
+			"Volvox"
 		]
 	},
 	"pageslist-desc": "Weist eng Lëscht vu Säiten",
@@ -11,5 +12,6 @@
 	"pageslist-last-modified": "Lescht Ännerung",
 	"pageslist-last-user": "Lescht Ännerung vum",
 	"pageslist-basepage": "Ënnersäite vun (Inklusiv Nummraum):",
-	"apihelp-pageslist-summary": "Weist eng Lëscht vu Säiten déi an der Wiki dra sinn."
+	"apihelp-pageslist-summary": "Weist eng Lëscht vu Säiten déi an der Wiki dra sinn.",
+	"apihelp-pageslist-param-length": "Zuel vun de Resultater fir zeréckzeginn"
 }
